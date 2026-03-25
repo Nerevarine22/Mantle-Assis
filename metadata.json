@@ -1,0 +1,5 @@
+{
+  "name": "Mantle AI Assistant",
+  "description": "AI assistant with official Mantle skills for network fundamentals, risk evaluation, portfolio analysis, and DeFi operations.",
+  "requestFramePermissions": []
+}
